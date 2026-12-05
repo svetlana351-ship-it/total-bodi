@@ -88,21 +88,21 @@
   .hero__back img { position: absolute; max-width: none; width: 100%; height: 108%; left: 0; top: -4%; object-fit: cover; object-position: left top; }
   .hero__col { position: absolute; inset: 0; z-index: 2; pointer-events: none;
     background: linear-gradient(to right, rgb(250 244 236 / .96) 0%, rgb(250 244 236 / .72) 38%, transparent 62%); }
-  .hero__copy { bottom: clamp(4.5rem, 13vh, 9rem); max-width: min(48rem, 62vw); }
+  .hero__copy { bottom: clamp(2.5rem, 6vh, 4.5rem); max-width: min(48rem, 62vw); }
   .hero__label { display: block; margin-bottom: var(--v-4); }
   .hero__copy .v-display { font-size: clamp(2.05rem, 1.1rem + 3.1vw, 3.85rem); }
   .hero__copy .v-lede { margin-top: var(--v-5); max-width: 44ch; font-size: clamp(1.05rem, .95rem + .5vw, 1.35rem); }
   .hero__cta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--v-4) var(--v-6); margin-top: var(--v-6); }
   .hero__tel { text-decoration: none; color: var(--v-ink); font-size: var(--v-t-sm); display: inline-flex; align-items: center; min-height: 44px; gap: .35em; }
   .hero__tel b { font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em; }
-  .hero__note { position: absolute; z-index: 3; right: var(--v-gutter); bottom: clamp(4.5rem, 13vh, 9rem); text-align: right; display: grid; gap: .25em; font-size: var(--v-t-sm); color: var(--v-ink);
+  .hero__note { position: absolute; z-index: 3; right: var(--v-gutter); bottom: clamp(2.5rem, 6vh, 4.5rem); text-align: right; display: grid; gap: .25em; font-size: var(--v-t-sm); color: var(--v-ink);
     padding: var(--v-4) var(--v-5); border-radius: var(--v-radius); background: color-mix(in oklab, var(--v-surface) 80%, transparent); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); box-shadow: var(--v-e1); }
   .hero__note .v-nums { font-family: var(--v-font-display); font-weight: 600; font-size: var(--v-t-lg); letter-spacing: -.01em; }
   @media (max-width: 860px) {
     .hero__back { inset: auto 0 0 0; height: 72%; -webkit-mask-image: linear-gradient(to bottom, transparent, #000 14%); mask-image: linear-gradient(to bottom, transparent, #000 14%); }
     .hero__back img { width: 100%; height: 100%; left: 0; top: 0; object-position: center bottom; }
     .hero__col { background: linear-gradient(to bottom, var(--v-canvas) 0%, var(--v-canvas) 42%, transparent 58%); }
-    .v-page .hero__copy { top: 4.6rem; bottom: auto; max-width: none; }
+    .v-page .hero__copy { top: 6rem; bottom: auto; max-width: none; }
     .hero__copy .v-display { font-size: clamp(1.7rem, 1rem + 4.2vw, 2.4rem); }
     .hero__copy .v-lede { font-size: var(--v-t-base); margin-top: var(--v-3); max-width: 36ch; }
     .hero__label { margin-bottom: var(--v-3); }
@@ -378,7 +378,7 @@
           <p class="v-lede">Приходите как есть: йога, пилатес, стретчинг и гамаки. Опыт и «форма» не нужны – тренер покажет технику и подберёт нагрузку.</p>
           <div class="hero__cta">
             <a class="v-btn" href="https://wa.me/79887735167?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BD%D0%BE%D0%B5%20%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B5%20%D0%B2%20Total%20Body." rel="noopener">Записаться на пробное</a>
-            <a class="hero__tel" href="tel:+79886407232">или позвоните <b>+7 (988) 640-72-32</b></a>
+            <a class="hero__tel" href="tel:+79886407232" aria-label="Позвонить: +7 (988) 640-72-32"><b>+7 (988) 640-72-32</b></a>
           </div>
         </div>
       </div>
