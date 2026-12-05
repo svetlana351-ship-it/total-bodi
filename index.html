@@ -95,21 +95,26 @@
   .hero__cta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--v-4) var(--v-6); margin-top: var(--v-6); }
   .hero__tel { text-decoration: none; color: var(--v-ink); font-size: var(--v-t-sm); display: inline-flex; align-items: center; min-height: 44px; gap: .35em; }
   .hero__tel b { font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em; }
+  .hero__tel-word { display: none; font-weight: 600; }
   .hero__note { position: absolute; z-index: 3; right: var(--v-gutter); bottom: clamp(2.5rem, 6vh, 4.5rem); text-align: right; display: grid; gap: .25em; font-size: var(--v-t-sm); color: var(--v-ink);
     padding: var(--v-4) var(--v-5); border-radius: var(--v-radius); background: color-mix(in oklab, var(--v-surface) 80%, transparent); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); box-shadow: var(--v-e1); }
   .hero__note .v-nums { font-family: var(--v-font-display); font-weight: 600; font-size: var(--v-t-lg); letter-spacing: -.01em; }
   @media (max-width: 860px) {
-    .hero__back { inset: auto 0 0 0; height: 72%; -webkit-mask-image: linear-gradient(to bottom, transparent, #000 14%); mask-image: linear-gradient(to bottom, transparent, #000 14%); }
+    .hero__back { inset: 0; height: 100%; -webkit-mask-image: linear-gradient(to bottom, transparent, #000 14%); mask-image: linear-gradient(to bottom, transparent, #000 14%); }
     .hero__back img { width: 100%; height: 100%; left: 0; top: 0; object-position: center bottom; }
-    .hero__col { background: linear-gradient(to bottom, var(--v-canvas) 0%, var(--v-canvas) 42%, transparent 58%); }
-    .v-page .hero__copy { top: 6rem; bottom: auto; max-width: none; }
+    .hero__col { background: linear-gradient(to bottom, rgb(250 244 236 / .96) 0%, rgb(250 244 236 / .5) 14%, transparent 30%, transparent 36%, rgb(250 244 236 / .55) 48%, rgb(250 244 236 / .86) 60%, rgb(250 244 236 / .95) 74%, var(--v-canvas) 88%); }
+    .v-page .hero__copy { top: auto; bottom: calc(clamp(1.25rem, 3.5vh, 2.5rem) + env(safe-area-inset-bottom, 0px)); max-width: none; }
     .hero__copy .v-display { font-size: clamp(1.7rem, 1rem + 4.2vw, 2.4rem); }
     .hero__copy .v-lede { font-size: var(--v-t-base); margin-top: var(--v-3); max-width: 36ch; }
     .hero__label { margin-bottom: var(--v-3); }
     .hero__cta { margin-top: var(--v-4); gap: var(--v-2) var(--v-5); }
+    .hero__tel { width: 100%; min-height: 52px; justify-content: center; text-align: center; }
+    .hero__tel b { text-decoration: none; }
+    .hero__tel-num { display: none; }
+    .hero__tel-word { display: inline; }
     .hero__note { display: none; }
   }
-  @media (max-width: 600px) and (max-height: 700px) { .hero__back { height: 64%; } .hero__copy .v-lede { display: none; } }
+  @media (max-width: 600px) and (max-height: 700px) { .hero__copy .v-lede { display: none; } }
 
   /* ---- знакомо: строки боли, поворот, широкий кадр со шторкой ------------- */
   .poka__head { display: grid; gap: var(--v-3); margin-bottom: var(--v-6); max-width: 52rem; }
@@ -336,7 +341,7 @@
   /* мобильные кнопки: на всю ширину и по центру */
   @media (max-width: 860px) {
     .hero__cta .v-btn, .close__cta .v-btn { width: 100%; justify-content: center; text-align: center; }
-    .hero__tel { width: fit-content; margin-top: var(--v-1); padding: .55em .9em; border-radius: 999px; background: var(--v-canvas); box-shadow: var(--v-e1); }
+    .hero__tel { width: 100%; justify-content: center; text-align: center; margin-top: var(--v-1); padding: .55em .9em; border-radius: 999px; background: var(--v-canvas); box-shadow: var(--v-e1); }
   }
 </style>
 </head>
@@ -378,7 +383,7 @@
           <p class="v-lede">Приходите как есть: йога, пилатес, стретчинг и гамаки. Опыт и «форма» не нужны – тренер покажет технику и подберёт нагрузку.</p>
           <div class="hero__cta">
             <a class="v-btn" href="https://wa.me/79887735167?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BD%D0%BE%D0%B5%20%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B5%20%D0%B2%20Total%20Body." rel="noopener">Записаться на пробное</a>
-            <a class="hero__tel" href="tel:+79886407232" aria-label="Позвонить: +7 (988) 640-72-32"><b>+7 (988) 640-72-32</b></a>
+            <a class="hero__tel" href="tel:+79886407232" aria-label="Позвонить: +7 (988) 640-72-32"><b class="hero__tel-num">+7 (988) 640-72-32</b><span class="hero__tel-word">Позвонить</span></a>
           </div>
         </div>
       </div>
